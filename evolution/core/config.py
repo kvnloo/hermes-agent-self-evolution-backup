@@ -12,6 +12,7 @@ if TYPE_CHECKING:
 # Ordinary MiniMax chat choices, with the default first.
 MINIMAX_MODELS = (
     "MiniMax-M3.1-Flash",
+    "MiniMax-M4",
     "MiniMax-M3",
 )
 

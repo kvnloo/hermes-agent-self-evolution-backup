@@ -16,7 +16,7 @@ _TEST_KEY = "offline-test-key"
 
 class TestMinimaxConstants:
     def test_minimax_models_contains_expected_ids(self):
-        assert MINIMAX_MODELS == ("MiniMax-M3.1-Flash", "MiniMax-M3")
+        assert MINIMAX_MODELS == ("MiniMax-M3.1-Flash", "MiniMax-M4", "MiniMax-M3")
 
     def test_minimax_flash_is_default(self):
         assert MINIMAX_MODELS[0] == "MiniMax-M3.1-Flash"
@@ -62,6 +62,7 @@ class TestEvolutionConfigMinimaxDefaults:
 
 class TestMakeLm:
     @pytest.mark.parametrize("model", [
+        "MiniMax-M4", "minimax/MiniMax-M4", "openai/MiniMax-M4",
         "MiniMax-M3.1-Flash", "minimax/MiniMax-M3.1-Flash",
         "openai/MiniMax-M3.1-Flash", "minimax/custom-model",
     ])

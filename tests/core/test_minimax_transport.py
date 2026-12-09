@@ -21,6 +21,8 @@ _TEST_KEY = "offline-test-key"
 @pytest.mark.parametrize("model", [
     f"minimax/{MINIMAX_MODELS[0]}",
     "MiniMax-M3",
+    "MiniMax-M4",
+    "openai/MiniMax-M4",
     "openai/MiniMax-M2.7",
     "MiniMax-M2.7-highspeed",
     "minimax/custom-model",
